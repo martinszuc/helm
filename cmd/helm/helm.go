@@ -14,6 +14,8 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
+//go:debug fips140=auto
+
 package main // import "helm.sh/helm/v4/cmd/helm"
 
 import (
